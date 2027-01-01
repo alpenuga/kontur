@@ -1,5 +1,5 @@
 /* КОНТУР — офлайн-кэш (cache-first для статики, сеть с фолбэком на кэш) */
-const CACHE = "kontur-v1";
+const CACHE = "kontur-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon.svg"];
 
 self.addEventListener("install", (event) => {
