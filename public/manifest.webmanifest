@@ -1,0 +1,34 @@
+{
+  "name": "КОНТУР — картинка в SVG",
+  "short_name": "КОНТУР",
+  "description": "Превращает любую картинку в готовый SVG-код для вставки. Полностью офлайн, без сервера.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#F3F0E6",
+  "background_color": "#F3F0E6",
+  "categories": ["graphics", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
