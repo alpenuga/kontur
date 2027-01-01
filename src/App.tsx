@@ -541,7 +541,7 @@ export default function App() {
               файлы остаются у вас
             </div>
             <div className="label leading-[1.7] text-ink/55 sm:text-right">
-              2026 · без трекеров
+              {new Date().getFullYear()} · без трекеров
               <br />
               <a href="#top" className="text-signal hover:underline">
                 наверх ↑
