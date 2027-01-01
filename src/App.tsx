@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import Workbench from "./components/Workbench";
-import DeployGuide from "./components/DeployGuide";
 import lightTable from "./assets/lighttable.jpg";
 
 /* ------------------------------------------------------------------ рамка */
@@ -263,9 +262,6 @@ export default function App() {
               <a className="transition-colors hover:text-signal" href="#oflayn">
                 офлайн / PWA
               </a>
-              <a className="transition-colors hover:text-signal" href="#github">
-                github / деплой
-              </a>
               <span className="flex items-center gap-1.5 text-ink/40">
                 <span
                   className={`inline-block h-2 w-2 ${online ? "bg-signal" : "bg-ink/30"}`}
@@ -518,22 +514,6 @@ export default function App() {
                 </svg>
               </div>
             </div>
-          </div>
-        </section>
-
-        {/* ---------------------------------------------------------- github */}
-        <section id="github" className="px-4 pb-16 sm:px-8 lg:px-12">
-          <div className="mx-auto max-w-[1500px]">
-            <div className="reveal flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-3">
-              <h2 className="font-display text-[clamp(1.8rem,5vw,3.4rem)] leading-[0.9] font-black tracking-[-0.03em] uppercase">
-                Укладываем на GitHub
-              </h2>
-              <p className="label max-w-md text-ink/55">
-                два маршрута · вручную через браузер · или сборка dist прямо на GitHub
-              </p>
-            </div>
-
-            <DeployGuide />
           </div>
         </section>
       </main>
