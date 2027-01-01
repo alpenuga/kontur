@@ -1,5 +1,3 @@
-# КОНТУР — сборка проекта на GitHub и публикация папки dist на GitHub Pages.
-# После заливки исходников в ветку main включите: Settings → Pages → Source: GitHub Actions.
 name: Сборка и публикация dist
 
 on:
@@ -30,12 +28,11 @@ jobs:
           cache: npm
 
       - name: Установить зависимости
-        run: npm ci
+        run: npm install
 
       - name: Собрать dist
         run: npm run build
 
-      # Артефакт dist можно скачать из браузера: Actions → запуск → Artifacts → dist
       - name: Отдать dist как артефакт
         uses: actions/upload-artifact@v4
         with:
@@ -44,6 +41,8 @@ jobs:
 
       - name: Подготовить GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Загрузить сборку для Pages
         uses: actions/upload-pages-artifact@v3
